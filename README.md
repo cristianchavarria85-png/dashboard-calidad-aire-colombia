@@ -104,6 +104,3 @@ Abre esa dirección en el navegador para utilizar el dashboard.
 - **Universidad:** Universidad Nacional Abierta y a Distancia
 - **Fecha:** diciembre de 2026
 
----
-
-**Proyecto académico:** análisis exploratorio de datos y desarrollo de un dashboard interactivo sobre la calidad del aire en Colombia.
